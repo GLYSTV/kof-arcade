@@ -1,26 +1,25 @@
-# KOF Arcade — Fighting 2D
+# KOF Arcade — Fase 3
 
-Juego de lucha 2D original para navegador, adaptable a celulares Android y computadoras.
+Prototipo original de lucha 2D para navegador, preparado para GitHub Pages y controles táctiles/teclado.
 
-## Cómo probarlo
-1. Descarga o descomprime el proyecto.
-2. Abre `index.html` en un navegador moderno.
-3. Pulsa **Iniciar combate**.
-
-## Publicar en GitHub Pages
-1. Crea un repositorio público en GitHub, por ejemplo `kof-arcade`.
-2. Sube los archivos `index.html`, `style.css`, `game.js` y `README.md` a la raíz.
-3. Entra en **Settings → Pages**.
-4. En **Build and deployment**, selecciona **Deploy from a branch**.
-5. Selecciona la rama `main` y la carpeta `/ (root)`, guarda.
-6. GitHub generará un enlace para jugar.
+## Novedades de Fase 3
+- Ocho luchadores originales con técnicas especiales diferenciadas visualmente.
+- Animación por estados: reposo, caminar, salto, golpe, patada, defensa y daño.
+- Poder especial con proyectiles, consumo de medidor y efectos de impacto.
+- Medidor de energía por personaje, combos, partículas y sacudida de cámara.
+- Defensa, cambio de luchador y combate por equipos de tres.
+- CPU rival, cronómetro, pausa, controles móviles y teclado.
 
 ## Controles
-- Computadora: A/D o flechas para moverse, W/↑ para saltar, J golpe, K patada, L poder.
-- Celular: usa los botones táctiles debajo de la arena.
+- A/D: moverse; W: saltar; S: agacharse.
+- J: golpe; K: patada; L: poder especial (requiere 35% de energía).
+- I: defensa; U: cambiar luchador.
+- En móvil usa los botones en pantalla.
 
-## Estado
-Versión inicial jugable: un jugador contra CPU, escenario Canvas, barras de vida, temporizador, ataques y controles táctiles.
+## Publicar en el repositorio existente
+1. Descarga y descomprime el ZIP.
+2. En `GLYSTV/kof-arcade`, reemplaza `index.html`, `style.css`, `game.js` y `README.md`.
+3. Confirma los cambios en la rama `main`.
+4. Espera a que GitHub Pages termine el despliegue.
 
-## Nota sobre propiedad intelectual
-Este es un prototipo original inspirado en el género de lucha arcade. No incluye personajes, música, sprites, logos ni archivos extraídos de The King of Fighters o Magic Plus 2. Para distribuir comercialmente, usa únicamente recursos propios o con licencia.
+Los personajes y recursos visuales son originales dibujados en Canvas; no se incluyen sprites oficiales ni archivos extraídos de The King of Fighters: Magic Plus 2. Esta versión es una base de desarrollo y no una reproducción oficial licenciada.
