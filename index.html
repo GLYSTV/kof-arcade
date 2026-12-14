@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#080b18">
+  <title>KOF Arcade — Fighting 2D</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="mark">K</span><div><strong>ARCADE FIGHTING</strong><small>2D · EDITION</small></div></div>
+      <div class="top-actions"><span class="status">● LISTO PARA COMBATIR</span><button id="soundBtn" class="mini">SONIDO: ON</button></div>
+    </header>
+
+    <section class="game-frame">
+      <div class="game-heading">
+        <div><span class="eyebrow">ROUND 01</span><h1>THE FIGHT BEGINS</h1></div>
+        <div class="round-pill">BEST OF 3</div>
+      </div>
+      <div class="hud">
+        <div class="fighter-info left-info"><b>PLAYER 1</b><span id="p1Name">BLAZE</span><div class="health"><i id="p1Health"></i></div></div>
+        <div class="timer" id="timer">99</div>
+        <div class="fighter-info right-info"><b>CPU</b><span id="p2Name">VORTEX</span><div class="health"><i id="p2Health"></i></div></div>
+      </div>
+      <div class="arena-wrap">
+        <canvas id="arena" width="960" height="460" aria-label="Juego de lucha 2D"></canvas>
+        <div class="overlay" id="overlay">
+          <div class="panel">
+            <div class="panel-kicker">ARCADE CHALLENGE</div>
+            <h2>READY<br><em>TO FIGHT?</em></h2>
+            <p>Entra al combate y demuestra quién domina la arena.</p>
+            <button id="startBtn" class="primary">▶ INICIAR COMBATE</button>
+            <small>WASD + J K L · Toca los controles en pantalla</small>
+          </div>
+        </div>
+        <div class="toast" id="toast"></div>
+      </div>
+      <div class="game-footer"><span>PLAYER 1 <b>VS</b> CPU</span><span id="message">Selecciona iniciar para jugar</span><span>ARCADE MODE</span></div>
+    </section>
+
+    <section class="controls">
+      <div class="control-group">
+        <div class="control-label">MOVIMIENTO <small>PLAYER 1</small></div>
+        <div class="dpad">
+          <button data-key="ArrowLeft" aria-label="Izquierda">◀</button>
+          <button data-key="ArrowUp" aria-label="Saltar">▲</button>
+          <button data-key="ArrowRight" aria-label="Derecha">▶</button>
+          <button data-key="ArrowDown" aria-label="Agacharse">▼</button>
+        </div>
+      </div>
+      <div class="control-group action-group">
+        <div class="control-label">ATAQUES <small>PLAYER 1</small></div>
+        <div class="actions">
+          <button class="attack punch" data-key="j">GOLPE<small>J</small></button>
+          <button class="attack kick" data-key="k">PATADA<small>K</small></button>
+          <button class="attack special" data-key="l">PODER<small>L</small></button>
+        </div>
+      </div>
+    </section>
+    <footer class="site-footer">KOF ARCADE · PROYECTO FAN-MADE ORIGINAL · HECHO PARA LA WEB</footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
